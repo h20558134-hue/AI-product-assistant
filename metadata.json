@@ -1,0 +1,8 @@
+{
+  "name": "Продуктовый Помощник",
+  "description": "Электронный помощник по выбору продуктов (овощи, мясо, рыба) в сетях SPAR, Пятерочка, Лента и Чижик с расчетом и сравнением цен, списком покупок и умными AI-советами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
